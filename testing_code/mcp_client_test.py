@@ -3,9 +3,9 @@ from pathlib import Path
 from fastmcp import Client
 
 #SERVER_FILE = "mcp_servers/weatherServer.py" #"mcp_servers/utilityServer.py"
-SAMPLE_INPUTS = {"get_city_weather": {"city": "Indore"}}
+SAMPLE_INPUTS = {"search_knowledge_base": {"query": "What is the company's leave policy?"}}
 
-SERVER_FILE = "../mcp_servers/utilityServer.py"  # Change this to the path of the server you want to test
+SERVER_FILE = "../mcp_servers/knowledge_base_search/knowledgebaseServer.py"  # Change this to the path of the server you want to test
 
 def result_to_text(result):
     parts = []
